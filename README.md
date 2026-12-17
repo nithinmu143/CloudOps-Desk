@@ -274,3 +274,30 @@ sent to login and that a non-admin cannot see admin assignment controls.
 ### Create Ticket
 ![Create Ticket](docs/screenshots/create-ticket.png)
 
+
+## Application Architecture
+
+React Frontend → Axios → Express REST API → Controllers and Services → Mongoose → MongoDB
+
+JWT authentication protects private routes, while role-based authorization controls access to ticket management operations.
+
+## AI Development Experience - Code0
+
+I used the Code0 VS Code extension to assist with development, application structure, implementation and testing.
+
+| Activity | How Code0 helped | Verification and outcome |
+|---|---|---|
+| Project foundation | Assisted with MERN project structure, Express configuration, MongoDB integration and React setup. | Verified server startup, API health response and frontend build. |
+| Authentication | Assisted with registration, login, JWT authentication, password hashing and role-based access. | Ran authentication tests covering valid and invalid credentials and protected routes. |
+| Frontend development | Assisted with React components, authentication screens, dashboard and ticket management interfaces. | Verified the production build and captured screenshots of the application. |
+| Testing and documentation | Assisted with API test cases, dependency checks and README documentation. | Independently ran the final test commands. All 13 backend tests passed, the frontend build succeeded and both dependency audits reported zero vulnerabilities. |
+
+Code0 was used as a development assistant. The final application was verified through automated tests, build checks and selected application workflows.
+
+## Known Limitations
+
+- The application currently requires a local development setup with MongoDB.
+- A publicly hosted live demo is not currently provided.
+- Dashboard updates require a manual refresh.
+- Automated tests primarily cover backend APIs rather than complete browser workflows.
+
